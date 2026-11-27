@@ -120,7 +120,7 @@ const Hero = () => {
                               transition-all duration-300 z-50 overflow-hidden">
                 <a 
                   href={personalInfo.resumeEn || "#"} 
-                  download="CV_Mhamed_Ouhanane_EN.pdf"
+                  download="Mhamed_Ouhanane_Resume_Global.pdf"
                   className="block px-5 py-3 text-sm font-medium text-gray-700 dark:text-gray-300 
                              hover:bg-marine-50 dark:hover:bg-marine-900/30 hover:text-marine-600 dark:hover:text-marine-400
                              border-b border-gray-100 dark:border-gray-700/30 transition-colors text-left"
