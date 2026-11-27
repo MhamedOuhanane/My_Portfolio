@@ -43,7 +43,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/m-hamed-ouhanane-986688340",
   location: "Marrakech, Morocco",
   bio: `Passionate Full-Stack Web Developer building modern and performant web applications. Trained at YouCode (OCP | UM6P), I master technologies like Java/Spring Boot, React.js, Django, and Laravel. I'm driven by technical challenges and continuous learning.`,
-  resumeEn: "/CV_Mhamed_Ouhanane_EN.pdf",
+  resumeEn: "/Mhamed_Ouhanane_Resume_Global.pdf",
   resumeFr: "/CV_Mhamed_Ouhanane_FR.pdf",
 };
 
